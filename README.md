@@ -32,4 +32,3 @@ Version: 1.0
 Brand: APTECFIRMWARE.COM
 
 Mobile Build Test Started.
-
