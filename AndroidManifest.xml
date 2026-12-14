@@ -41,7 +41,7 @@
     </queries>
     <application
         android:theme="@style/Theme.Vanguard"
-        android:label="VANGUARD"
+        android:label="KGAPK"
         android:icon="@mipmap/ic_launcher"
         android:name="com.apocrypho.Base"
         android:allowBackup="false"
