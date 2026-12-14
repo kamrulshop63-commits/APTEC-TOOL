@@ -24,3 +24,12 @@ The first build may take a few minutes. GitHub may require email verification or
 - Kotlin / Android Gradle Plugin: 2.0.21 / 8.7.3
 
 This project does not copy proprietary Vanguard/CellTool code, private server APIs, license/vault modules, or bypass functionality. Add only APIs and services you own or are authorized to use. Never put private API keys in an APK or public repository.
+
+APTEC TOOL - Build Test
+
+Project Name: APTEC TOOL
+Version: 1.0
+Brand: APTECFIRMWARE.COM
+
+Mobile Build Test Started.
+
